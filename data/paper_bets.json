@@ -977,8 +977,20 @@
     "observed_at": "2026-11-18T21:07:34Z",
     "registered_at": "2026-11-18T21:08:39+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-01T10:52:06+00:00",
+    "final_scores": [
+      {
+        "name": "Jacksonville Jaguars",
+        "score": "37"
+      },
+      {
+        "name": "Tennessee Titans",
+        "score": "20"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "soccer_epl",
@@ -1619,8 +1631,20 @@
     "observed_at": "2026-11-23T09:40:00Z",
     "registered_at": "2026-11-23T09:40:16+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-01T10:52:06+00:00",
+    "final_scores": [
+      {
+        "name": "Leeds United",
+        "score": "3"
+      },
+      {
+        "name": "Coventry City",
+        "score": "0"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "soccer_epl",
@@ -1637,8 +1661,20 @@
     "observed_at": "2026-11-23T09:39:59Z",
     "registered_at": "2026-11-23T09:40:16+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-01T10:52:06+00:00",
+    "final_scores": [
+      {
+        "name": "Leeds United",
+        "score": "3"
+      },
+      {
+        "name": "Coventry City",
+        "score": "0"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "soccer_epl",
@@ -1825,5 +1861,95 @@
       }
     ],
     "settlement_source": "THE_ODDS_API"
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "9629fcc970336d106d144eaa25cec853",
+    "home_team": "Liverpool",
+    "away_team": "Sunderland",
+    "commence_time": "2026-12-02T19:30:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Sunderland",
+    "bookmaker": "betfair_ex_eu",
+    "odds": 11.5,
+    "estimated_ev": 16.35,
+    "observed_at": "2026-12-01T10:51:41Z",
+    "registered_at": "2026-12-01T10:52:06+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "9629fcc970336d106d144eaa25cec853",
+    "home_team": "Liverpool",
+    "away_team": "Sunderland",
+    "commence_time": "2026-12-02T19:30:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Sunderland",
+    "bookmaker": "matchbook",
+    "odds": 11.5,
+    "estimated_ev": 16.35,
+    "observed_at": "2026-12-01T10:51:50Z",
+    "registered_at": "2026-12-01T10:52:06+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "9629fcc970336d106d144eaa25cec853",
+    "home_team": "Liverpool",
+    "away_team": "Sunderland",
+    "commence_time": "2026-12-02T19:30:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Sunderland",
+    "bookmaker": "coolbet",
+    "odds": 11.0,
+    "estimated_ev": 11.17,
+    "observed_at": "2026-12-01T10:51:01Z",
+    "registered_at": "2026-12-01T10:52:06+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "836ad618789e171f7357649ce8e62b49",
+    "home_team": "Chelsea",
+    "away_team": "Crystal Palace",
+    "commence_time": "2026-12-02T19:30:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Crystal Palace",
+    "bookmaker": "betfair_ex_eu",
+    "odds": 5.9,
+    "estimated_ev": 8.27,
+    "observed_at": "2026-12-01T10:51:41Z",
+    "registered_at": "2026-12-01T10:52:06+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "836ad618789e171f7357649ce8e62b49",
+    "home_team": "Chelsea",
+    "away_team": "Crystal Palace",
+    "commence_time": "2026-12-02T19:30:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Crystal Palace",
+    "bookmaker": "matchbook",
+    "odds": 5.9,
+    "estimated_ev": 8.27,
+    "observed_at": "2026-12-01T10:51:50Z",
+    "registered_at": "2026-12-01T10:52:06+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
   }
 ]

@@ -1613,8 +1613,20 @@
     "observed_at": "2026-11-23T09:39:18Z",
     "registered_at": "2026-11-23T09:40:16+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-03T10:55:23+00:00",
+    "final_scores": [
+      {
+        "name": "Liverpool",
+        "score": "2"
+      },
+      {
+        "name": "Sunderland",
+        "score": "1"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "soccer_epl",
@@ -1691,8 +1703,20 @@
     "observed_at": "2026-11-23T09:39:36Z",
     "registered_at": "2026-11-23T09:40:16+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-03T10:55:23+00:00",
+    "final_scores": [
+      {
+        "name": "Liverpool",
+        "score": "2"
+      },
+      {
+        "name": "Sunderland",
+        "score": "1"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "soccer_epl",
@@ -1709,8 +1733,20 @@
     "observed_at": "2026-11-23T09:39:18Z",
     "registered_at": "2026-11-23T09:40:16+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-03T10:55:23+00:00",
+    "final_scores": [
+      {
+        "name": "Liverpool",
+        "score": "2"
+      },
+      {
+        "name": "Sunderland",
+        "score": "1"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "basketball_nba",
@@ -1877,8 +1913,20 @@
     "observed_at": "2026-12-01T10:51:41Z",
     "registered_at": "2026-12-01T10:52:06+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-03T10:55:23+00:00",
+    "final_scores": [
+      {
+        "name": "Liverpool",
+        "score": "2"
+      },
+      {
+        "name": "Sunderland",
+        "score": "1"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "soccer_epl",
@@ -1895,8 +1943,20 @@
     "observed_at": "2026-12-01T10:51:50Z",
     "registered_at": "2026-12-01T10:52:06+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-03T10:55:23+00:00",
+    "final_scores": [
+      {
+        "name": "Liverpool",
+        "score": "2"
+      },
+      {
+        "name": "Sunderland",
+        "score": "1"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "soccer_epl",
@@ -1913,8 +1973,20 @@
     "observed_at": "2026-12-01T10:51:01Z",
     "registered_at": "2026-12-01T10:52:06+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-03T10:55:23+00:00",
+    "final_scores": [
+      {
+        "name": "Liverpool",
+        "score": "2"
+      },
+      {
+        "name": "Sunderland",
+        "score": "1"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "soccer_epl",
@@ -1931,8 +2003,20 @@
     "observed_at": "2026-12-01T10:51:41Z",
     "registered_at": "2026-12-01T10:52:06+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-03T10:55:23+00:00",
+    "final_scores": [
+      {
+        "name": "Chelsea",
+        "score": "2"
+      },
+      {
+        "name": "Crystal Palace",
+        "score": "1"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "soccer_epl",
@@ -1949,8 +2033,20 @@
     "observed_at": "2026-12-01T10:51:50Z",
     "registered_at": "2026-12-01T10:52:06+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-03T10:55:23+00:00",
+    "final_scores": [
+      {
+        "name": "Chelsea",
+        "score": "2"
+      },
+      {
+        "name": "Crystal Palace",
+        "score": "1"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "basketball_nba",
@@ -2158,6 +2254,96 @@
     "estimated_ev": 5.82,
     "observed_at": "2026-12-02T22:11:16Z",
     "registered_at": "2026-12-02T22:11:28+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "d9b748c2294aa4a1c25edef3545c3dc1",
+    "home_team": "Leeds United",
+    "away_team": "Ipswich Town",
+    "commence_time": "2026-12-05T15:00:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Ipswich Town",
+    "bookmaker": "matchbook",
+    "odds": 7.6,
+    "estimated_ev": 9.14,
+    "observed_at": "2026-12-03T10:54:52Z",
+    "registered_at": "2026-12-03T10:55:23+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "d9b748c2294aa4a1c25edef3545c3dc1",
+    "home_team": "Leeds United",
+    "away_team": "Ipswich Town",
+    "commence_time": "2026-12-05T15:00:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Ipswich Town",
+    "bookmaker": "betfair_ex_eu",
+    "odds": 7.6,
+    "estimated_ev": 9.14,
+    "observed_at": "2026-12-03T10:55:05Z",
+    "registered_at": "2026-12-03T10:55:23+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "88d35821624d281c227d9e8d6aa4e2b8",
+    "home_team": "Bournemouth",
+    "away_team": "Hull City",
+    "commence_time": "2026-12-05T15:00:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Hull City",
+    "bookmaker": "matchbook",
+    "odds": 8.6,
+    "estimated_ev": 9.06,
+    "observed_at": "2026-12-03T10:54:52Z",
+    "registered_at": "2026-12-03T10:55:23+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "88d35821624d281c227d9e8d6aa4e2b8",
+    "home_team": "Bournemouth",
+    "away_team": "Hull City",
+    "commence_time": "2026-12-05T15:00:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Hull City",
+    "bookmaker": "betfair_ex_eu",
+    "odds": 8.6,
+    "estimated_ev": 9.06,
+    "observed_at": "2026-12-03T10:55:05Z",
+    "registered_at": "2026-12-03T10:55:23+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "88d35821624d281c227d9e8d6aa4e2b8",
+    "home_team": "Bournemouth",
+    "away_team": "Hull City",
+    "commence_time": "2026-12-05T15:00:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Hull City",
+    "bookmaker": "unibet_nl",
+    "odds": 8.5,
+    "estimated_ev": 7.8,
+    "observed_at": "2026-12-03T10:55:05Z",
+    "registered_at": "2026-12-03T10:55:23+00:00",
     "stake": 100,
     "status": "PENDING",
     "profit": null

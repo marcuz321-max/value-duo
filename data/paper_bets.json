@@ -2363,8 +2363,20 @@
     "observed_at": "2026-12-03T22:05:13Z",
     "registered_at": "2026-12-03T22:05:26+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-04T09:32:09+00:00",
+    "final_scores": [
+      {
+        "name": "Portland Trail Blazers",
+        "score": "118"
+      },
+      {
+        "name": "Utah Jazz",
+        "score": "109"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "basketball_nba",
@@ -2381,8 +2393,20 @@
     "observed_at": "2026-12-03T22:04:41Z",
     "registered_at": "2026-12-03T22:05:26+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-04T09:32:09+00:00",
+    "final_scores": [
+      {
+        "name": "Portland Trail Blazers",
+        "score": "118"
+      },
+      {
+        "name": "Utah Jazz",
+        "score": "109"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "basketball_nba",
@@ -2398,6 +2422,54 @@
     "estimated_ev": 3.02,
     "observed_at": "2026-12-03T22:05:24Z",
     "registered_at": "2026-12-03T22:05:26+00:00",
+    "stake": 100,
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-04T09:32:09+00:00",
+    "final_scores": [
+      {
+        "name": "Portland Trail Blazers",
+        "score": "118"
+      },
+      {
+        "name": "Utah Jazz",
+        "score": "109"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
+  },
+  {
+    "sport": "icehockey_nhl",
+    "event": "cb7bf8f46cd3dc0e96887169dd05f2a4",
+    "home_team": "St Louis Blues",
+    "away_team": "Chicago Blackhawks",
+    "commence_time": "2026-12-05T01:10:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Chicago Blackhawks",
+    "bookmaker": "matchbook",
+    "odds": 3.55,
+    "estimated_ev": 5.36,
+    "observed_at": "2026-12-04T09:31:51Z",
+    "registered_at": "2026-12-04T09:32:09+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "icehockey_nhl",
+    "event": "5752b61ba32837f68f50dbf83aee464f",
+    "home_team": "Vancouver Canucks",
+    "away_team": "Buffalo Sabres",
+    "commence_time": "2026-12-05T02:10:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Vancouver Canucks",
+    "bookmaker": "matchbook",
+    "odds": 2.92,
+    "estimated_ev": 4.17,
+    "observed_at": "2026-12-04T09:31:51Z",
+    "registered_at": "2026-12-04T09:32:09+00:00",
     "stake": 100,
     "status": "PENDING",
     "profit": null

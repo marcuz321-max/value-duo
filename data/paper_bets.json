@@ -2491,5 +2491,41 @@
     "stake": 100,
     "status": "PENDING",
     "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "fead8c029f933d58e55e0bd36236e87e",
+    "home_team": "Manchester United",
+    "away_team": "Coventry City",
+    "commence_time": "2026-12-05T15:00:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Coventry City",
+    "bookmaker": "unibet_nl",
+    "odds": 6.25,
+    "estimated_ev": 9.8,
+    "observed_at": "2026-12-05T09:11:14Z",
+    "registered_at": "2026-12-05T09:11:30+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "fead8c029f933d58e55e0bd36236e87e",
+    "home_team": "Manchester United",
+    "away_team": "Coventry City",
+    "commence_time": "2026-12-05T15:00:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Coventry City",
+    "bookmaker": "unibet_se",
+    "odds": 6.25,
+    "estimated_ev": 9.8,
+    "observed_at": "2026-12-05T09:11:01Z",
+    "registered_at": "2026-12-05T09:11:30+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
   }
 ]

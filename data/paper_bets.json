@@ -2273,8 +2273,20 @@
     "observed_at": "2026-12-03T10:54:52Z",
     "registered_at": "2026-12-03T10:55:23+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-06T09:09:26+00:00",
+    "final_scores": [
+      {
+        "name": "Leeds United",
+        "score": "2"
+      },
+      {
+        "name": "Ipswich Town",
+        "score": "1"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "soccer_epl",
@@ -2291,8 +2303,20 @@
     "observed_at": "2026-12-03T10:55:05Z",
     "registered_at": "2026-12-03T10:55:23+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-06T09:09:26+00:00",
+    "final_scores": [
+      {
+        "name": "Leeds United",
+        "score": "2"
+      },
+      {
+        "name": "Ipswich Town",
+        "score": "1"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "soccer_epl",
@@ -2309,8 +2333,20 @@
     "observed_at": "2026-12-03T10:54:52Z",
     "registered_at": "2026-12-03T10:55:23+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "WIN",
+    "profit": 760.0,
+    "settled_at": "2026-12-06T09:09:26+00:00",
+    "final_scores": [
+      {
+        "name": "Bournemouth",
+        "score": "0"
+      },
+      {
+        "name": "Hull City",
+        "score": "2"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "soccer_epl",
@@ -2327,8 +2363,20 @@
     "observed_at": "2026-12-03T10:55:05Z",
     "registered_at": "2026-12-03T10:55:23+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "WIN",
+    "profit": 760.0,
+    "settled_at": "2026-12-06T09:09:26+00:00",
+    "final_scores": [
+      {
+        "name": "Bournemouth",
+        "score": "0"
+      },
+      {
+        "name": "Hull City",
+        "score": "2"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "soccer_epl",
@@ -2345,8 +2393,20 @@
     "observed_at": "2026-12-03T10:55:05Z",
     "registered_at": "2026-12-03T10:55:23+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "WIN",
+    "profit": 750.0,
+    "settled_at": "2026-12-06T09:09:26+00:00",
+    "final_scores": [
+      {
+        "name": "Bournemouth",
+        "score": "0"
+      },
+      {
+        "name": "Hull City",
+        "score": "2"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "basketball_nba",
@@ -2507,8 +2567,20 @@
     "observed_at": "2026-12-05T09:11:14Z",
     "registered_at": "2026-12-05T09:11:30+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-06T09:09:26+00:00",
+    "final_scores": [
+      {
+        "name": "Manchester United",
+        "score": "3"
+      },
+      {
+        "name": "Coventry City",
+        "score": "1"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "soccer_epl",
@@ -2525,8 +2597,20 @@
     "observed_at": "2026-12-05T09:11:01Z",
     "registered_at": "2026-12-05T09:11:30+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-06T09:09:26+00:00",
+    "final_scores": [
+      {
+        "name": "Manchester United",
+        "score": "3"
+      },
+      {
+        "name": "Coventry City",
+        "score": "1"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "basketball_nba",

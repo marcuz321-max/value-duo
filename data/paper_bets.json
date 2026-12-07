@@ -2183,8 +2183,20 @@
     "observed_at": "2026-12-02T22:11:07Z",
     "registered_at": "2026-12-02T22:11:28+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-07T09:43:50+00:00",
+    "final_scores": [
+      {
+        "name": "Denver Broncos",
+        "score": "41"
+      },
+      {
+        "name": "Miami Dolphins",
+        "score": "10"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "americanfootball_nfl",
@@ -2201,8 +2213,20 @@
     "observed_at": "2026-12-02T22:11:07Z",
     "registered_at": "2026-12-02T22:11:28+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-07T09:43:50+00:00",
+    "final_scores": [
+      {
+        "name": "Denver Broncos",
+        "score": "41"
+      },
+      {
+        "name": "Miami Dolphins",
+        "score": "10"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "americanfootball_nfl",
@@ -2219,8 +2243,20 @@
     "observed_at": "2026-12-02T22:11:07Z",
     "registered_at": "2026-12-02T22:11:28+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-07T09:43:50+00:00",
+    "final_scores": [
+      {
+        "name": "New Orleans Saints",
+        "score": "20"
+      },
+      {
+        "name": "Green Bay Packers",
+        "score": "33"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "americanfootball_nfl",
@@ -2237,8 +2273,20 @@
     "observed_at": "2026-12-02T22:10:23Z",
     "registered_at": "2026-12-02T22:11:28+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "WIN",
+    "profit": 450.0,
+    "settled_at": "2026-12-07T09:43:50+00:00",
+    "final_scores": [
+      {
+        "name": "New England Patriots",
+        "score": "26"
+      },
+      {
+        "name": "Buffalo Bills",
+        "score": "24"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "americanfootball_nfl",
@@ -2255,8 +2303,20 @@
     "observed_at": "2026-12-02T22:11:16Z",
     "registered_at": "2026-12-02T22:11:28+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "WIN",
+    "profit": 450.0,
+    "settled_at": "2026-12-07T09:43:50+00:00",
+    "final_scores": [
+      {
+        "name": "New England Patriots",
+        "score": "26"
+      },
+      {
+        "name": "Buffalo Bills",
+        "score": "24"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "soccer_epl",
@@ -2549,8 +2609,20 @@
     "observed_at": "2026-12-04T21:06:56Z",
     "registered_at": "2026-12-04T21:07:56+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-07T09:43:50+00:00",
+    "final_scores": [
+      {
+        "name": "Denver Broncos",
+        "score": "41"
+      },
+      {
+        "name": "Miami Dolphins",
+        "score": "10"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "soccer_epl",
@@ -2627,8 +2699,20 @@
     "observed_at": "2026-12-05T21:02:21Z",
     "registered_at": "2026-12-05T21:04:12+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-07T09:43:50+00:00",
+    "final_scores": [
+      {
+        "name": "Denver Nuggets",
+        "score": "115"
+      },
+      {
+        "name": "Sacramento Kings",
+        "score": "102"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "basketball_nba",
@@ -2645,8 +2729,20 @@
     "observed_at": "2026-12-05T21:00:56Z",
     "registered_at": "2026-12-05T21:04:12+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-07T09:43:50+00:00",
+    "final_scores": [
+      {
+        "name": "Denver Nuggets",
+        "score": "115"
+      },
+      {
+        "name": "Sacramento Kings",
+        "score": "102"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "basketball_nba",
@@ -2663,8 +2759,20 @@
     "observed_at": "2026-12-05T21:03:41Z",
     "registered_at": "2026-12-05T21:04:12+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "WIN",
+    "profit": 420.0,
+    "settled_at": "2026-12-07T09:43:50+00:00",
+    "final_scores": [
+      {
+        "name": "New York Knicks",
+        "score": "112"
+      },
+      {
+        "name": "Washington Wizards",
+        "score": "115"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "basketball_nba",
@@ -2681,8 +2789,20 @@
     "observed_at": "2026-12-05T21:03:41Z",
     "registered_at": "2026-12-05T21:04:12+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-07T09:43:50+00:00",
+    "final_scores": [
+      {
+        "name": "Denver Nuggets",
+        "score": "115"
+      },
+      {
+        "name": "Sacramento Kings",
+        "score": "102"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "americanfootball_nfl",
@@ -2699,8 +2819,20 @@
     "observed_at": "2026-12-06T21:04:21Z",
     "registered_at": "2026-12-06T21:05:55+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-07T09:43:50+00:00",
+    "final_scores": [
+      {
+        "name": "Denver Broncos",
+        "score": "41"
+      },
+      {
+        "name": "Miami Dolphins",
+        "score": "10"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "americanfootball_nfl",
@@ -2717,8 +2849,20 @@
     "observed_at": "2026-12-06T21:05:17Z",
     "registered_at": "2026-12-06T21:05:55+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-07T09:43:50+00:00",
+    "final_scores": [
+      {
+        "name": "Minnesota Vikings",
+        "score": "30"
+      },
+      {
+        "name": "Carolina Panthers",
+        "score": "17"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "americanfootball_nfl",
@@ -2734,6 +2878,96 @@
     "estimated_ev": 4.67,
     "observed_at": "2026-12-06T21:05:51Z",
     "registered_at": "2026-12-06T21:05:55+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "071f9e0e91b0a046d4ea64ceb0634310",
+    "home_team": "Manchester City",
+    "away_team": "Hull City",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Draw",
+    "bookmaker": "onexbet",
+    "odds": 8.5,
+    "estimated_ev": 11.38,
+    "observed_at": "2026-12-07T09:42:50Z",
+    "registered_at": "2026-12-07T09:43:50+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "071f9e0e91b0a046d4ea64ceb0634310",
+    "home_team": "Manchester City",
+    "away_team": "Hull City",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Hull City",
+    "bookmaker": "tipico_de",
+    "odds": 13.0,
+    "estimated_ev": 9.01,
+    "observed_at": "2026-12-07T09:41:31Z",
+    "registered_at": "2026-12-07T09:43:50+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "071f9e0e91b0a046d4ea64ceb0634310",
+    "home_team": "Manchester City",
+    "away_team": "Hull City",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Hull City",
+    "bookmaker": "marathonbet",
+    "odds": 13.0,
+    "estimated_ev": 8.9,
+    "observed_at": "2026-12-07T09:43:30Z",
+    "registered_at": "2026-12-07T09:43:50+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "071f9e0e91b0a046d4ea64ceb0634310",
+    "home_team": "Manchester City",
+    "away_team": "Hull City",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Hull City",
+    "bookmaker": "unibet_se",
+    "odds": 13.0,
+    "estimated_ev": 8.8,
+    "observed_at": "2026-12-07T09:43:26Z",
+    "registered_at": "2026-12-07T09:43:50+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "071f9e0e91b0a046d4ea64ceb0634310",
+    "home_team": "Manchester City",
+    "away_team": "Hull City",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Hull City",
+    "bookmaker": "unibet_nl",
+    "odds": 13.0,
+    "estimated_ev": 8.8,
+    "observed_at": "2026-12-07T09:42:58Z",
+    "registered_at": "2026-12-07T09:43:50+00:00",
     "stake": 100,
     "status": "PENDING",
     "profit": null

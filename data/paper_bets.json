@@ -2971,5 +2971,41 @@
     "stake": 100,
     "status": "PENDING",
     "profit": null
+  },
+  {
+    "sport": "basketball_nba",
+    "event": "d227a4aed470de9d15141e0e5fd3191e",
+    "home_team": "Atlanta Hawks",
+    "away_team": "Boston Celtics",
+    "commence_time": "2026-12-09T00:10:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Atlanta Hawks",
+    "bookmaker": "betfair_ex_eu",
+    "odds": 2.58,
+    "estimated_ev": 3.36,
+    "observed_at": "2026-12-07T21:15:50Z",
+    "registered_at": "2026-12-07T21:16:23+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "basketball_nba",
+    "event": "59ebce97464775b69a51777d9647b2e8",
+    "home_team": "Toronto Raptors",
+    "away_team": "Charlotte Hornets",
+    "commence_time": "2026-12-08T00:40:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Charlotte Hornets",
+    "bookmaker": "matchbook",
+    "odds": 3.25,
+    "estimated_ev": 3.32,
+    "observed_at": "2026-12-07T21:16:18Z",
+    "registered_at": "2026-12-07T21:16:23+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
   }
 ]

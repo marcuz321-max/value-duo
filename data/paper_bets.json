@@ -3211,5 +3211,23 @@
     "stake": 100,
     "status": "PENDING",
     "profit": null
+  },
+  {
+    "sport": "basketball_nba",
+    "event": "34ff61dda661c447d568b9cfa765c26d",
+    "home_team": "Los Angeles Clippers",
+    "away_team": "Houston Rockets",
+    "commence_time": "2026-12-11T03:40:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Los Angeles Clippers",
+    "bookmaker": "betfair_ex_eu",
+    "odds": 4.4,
+    "estimated_ev": 6.69,
+    "observed_at": "2026-12-09T21:25:47Z",
+    "registered_at": "2026-12-09T21:26:04+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
   }
 ]

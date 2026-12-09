@@ -2987,8 +2987,20 @@
     "observed_at": "2026-12-07T21:15:50Z",
     "registered_at": "2026-12-07T21:16:23+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-09T10:10:13+00:00",
+    "final_scores": [
+      {
+        "name": "Atlanta Hawks",
+        "score": "97"
+      },
+      {
+        "name": "Boston Celtics",
+        "score": "111"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "basketball_nba",
@@ -3142,6 +3154,60 @@
     "estimated_ev": 7.68,
     "observed_at": "2026-12-08T21:08:54Z",
     "registered_at": "2026-12-08T21:09:19+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "071f9e0e91b0a046d4ea64ceb0634310",
+    "home_team": "Manchester City",
+    "away_team": "Hull City",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Hull City",
+    "bookmaker": "onexbet",
+    "odds": 15.0,
+    "estimated_ev": 13.42,
+    "observed_at": "2026-12-09T10:09:28Z",
+    "registered_at": "2026-12-09T10:10:13+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "071f9e0e91b0a046d4ea64ceb0634310",
+    "home_team": "Manchester City",
+    "away_team": "Hull City",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Hull City",
+    "bookmaker": "betfair_ex_eu",
+    "odds": 15.0,
+    "estimated_ev": 13.42,
+    "observed_at": "2026-12-09T10:09:50Z",
+    "registered_at": "2026-12-09T10:10:13+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "e659a79df5633ddadf312a6330fbc67b",
+    "home_team": "Brighton and Hove Albion",
+    "away_team": "Ipswich Town",
+    "commence_time": "2026-12-20T14:00:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Ipswich Town",
+    "bookmaker": "betfair_ex_eu",
+    "odds": 8.2,
+    "estimated_ev": 7.5,
+    "observed_at": "2026-12-09T10:09:50Z",
+    "registered_at": "2026-12-09T10:10:13+00:00",
     "stake": 100,
     "status": "PENDING",
     "profit": null

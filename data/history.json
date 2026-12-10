@@ -374,5 +374,14 @@
     "input_rows": 440,
     "offer_count": 220,
     "reviewed_count": 3
+  },
+  {
+    "generated_at": "2026-12-10T21:37:26+00:00",
+    "sports": [
+      "americanfootball_nfl"
+    ],
+    "input_rows": 1676,
+    "offer_count": 838,
+    "reviewed_count": 17
   }
 ]

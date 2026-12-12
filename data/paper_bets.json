@@ -3475,5 +3475,23 @@
     "stake": 100,
     "status": "PENDING",
     "profit": null
+  },
+  {
+    "sport": "americanfootball_nfl",
+    "event": "99719df35bc2efdcc72096f865ed8841",
+    "home_team": "Green Bay Packers",
+    "away_team": "Miami Dolphins",
+    "commence_time": "2026-12-20T18:00:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Miami Dolphins",
+    "bookmaker": "sport888",
+    "odds": 9.0,
+    "estimated_ev": 7.08,
+    "observed_at": "2026-12-12T21:27:08Z",
+    "registered_at": "2026-12-12T21:27:15+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
   }
 ]

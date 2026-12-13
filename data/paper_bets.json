@@ -3437,8 +3437,20 @@
     "observed_at": "2026-12-11T21:27:06Z",
     "registered_at": "2026-12-11T21:27:20+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-13T09:56:57+00:00",
+    "final_scores": [
+      {
+        "name": "Utah Jazz",
+        "score": "123"
+      },
+      {
+        "name": "Denver Nuggets",
+        "score": "137"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "basketball_nba",
@@ -3455,8 +3467,20 @@
     "observed_at": "2026-12-11T21:27:06Z",
     "registered_at": "2026-12-11T21:27:20+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "WIN",
+    "profit": 154.0,
+    "settled_at": "2026-12-13T09:56:57+00:00",
+    "final_scores": [
+      {
+        "name": "Philadelphia 76ers",
+        "score": "100"
+      },
+      {
+        "name": "Orlando Magic",
+        "score": "118"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "basketball_nba",
@@ -3473,8 +3497,20 @@
     "observed_at": "2026-12-11T21:27:06Z",
     "registered_at": "2026-12-11T21:27:20+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-13T09:56:57+00:00",
+    "final_scores": [
+      {
+        "name": "Memphis Grizzlies",
+        "score": "136"
+      },
+      {
+        "name": "Milwaukee Bucks",
+        "score": "103"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "americanfootball_nfl",
@@ -3490,6 +3526,24 @@
     "estimated_ev": 7.08,
     "observed_at": "2026-12-12T21:27:08Z",
     "registered_at": "2026-12-12T21:27:15+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "f5e520d67f4c776f3b24ba967e835d4c",
+    "home_team": "Bournemouth",
+    "away_team": "Coventry City",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Coventry City",
+    "bookmaker": "unibet_nl",
+    "odds": 7.5,
+    "estimated_ev": 7.7,
+    "observed_at": "2026-12-13T09:56:57Z",
+    "registered_at": "2026-12-13T09:56:57+00:00",
     "stake": 100,
     "status": "PENDING",
     "profit": null

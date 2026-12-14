@@ -3083,8 +3083,20 @@
     "observed_at": "2026-12-08T21:08:54Z",
     "registered_at": "2026-12-08T21:09:19+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-14T08:59:48+00:00",
+    "final_scores": [
+      {
+        "name": "Miami Dolphins",
+        "score": "23"
+      },
+      {
+        "name": "Chicago Bears",
+        "score": "29"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "americanfootball_nfl",
@@ -3101,8 +3113,20 @@
     "observed_at": "2026-12-08T21:08:22Z",
     "registered_at": "2026-12-08T21:09:19+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-14T08:59:48+00:00",
+    "final_scores": [
+      {
+        "name": "Miami Dolphins",
+        "score": "23"
+      },
+      {
+        "name": "Chicago Bears",
+        "score": "29"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "americanfootball_nfl",
@@ -3119,8 +3143,20 @@
     "observed_at": "2026-12-08T21:09:10Z",
     "registered_at": "2026-12-08T21:09:19+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-14T08:59:48+00:00",
+    "final_scores": [
+      {
+        "name": "Miami Dolphins",
+        "score": "23"
+      },
+      {
+        "name": "Chicago Bears",
+        "score": "29"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "americanfootball_nfl",
@@ -3137,8 +3173,20 @@
     "observed_at": "2026-12-08T21:08:13Z",
     "registered_at": "2026-12-08T21:09:19+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-14T08:59:48+00:00",
+    "final_scores": [
+      {
+        "name": "Miami Dolphins",
+        "score": "23"
+      },
+      {
+        "name": "Chicago Bears",
+        "score": "29"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "americanfootball_nfl",
@@ -3155,8 +3203,20 @@
     "observed_at": "2026-12-08T21:08:54Z",
     "registered_at": "2026-12-08T21:09:19+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-14T08:59:48+00:00",
+    "final_scores": [
+      {
+        "name": "Miami Dolphins",
+        "score": "23"
+      },
+      {
+        "name": "Chicago Bears",
+        "score": "29"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "soccer_epl",
@@ -3311,8 +3371,20 @@
     "observed_at": "2026-12-10T21:36:55Z",
     "registered_at": "2026-12-10T21:37:27+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-14T08:59:48+00:00",
+    "final_scores": [
+      {
+        "name": "Detroit Lions",
+        "score": "31"
+      },
+      {
+        "name": "Tennessee Titans",
+        "score": "24"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "americanfootball_nfl",
@@ -3329,8 +3401,20 @@
     "observed_at": "2026-12-10T21:37:25Z",
     "registered_at": "2026-12-10T21:37:27+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-14T08:59:48+00:00",
+    "final_scores": [
+      {
+        "name": "Detroit Lions",
+        "score": "31"
+      },
+      {
+        "name": "Tennessee Titans",
+        "score": "24"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "americanfootball_nfl",
@@ -3347,8 +3431,20 @@
     "observed_at": "2026-12-10T21:37:10Z",
     "registered_at": "2026-12-10T21:37:27+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-14T08:59:48+00:00",
+    "final_scores": [
+      {
+        "name": "San Francisco 49ers",
+        "score": "27"
+      },
+      {
+        "name": "Los Angeles Rams",
+        "score": "12"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "americanfootball_nfl",
@@ -3365,8 +3461,20 @@
     "observed_at": "2026-12-10T21:36:21Z",
     "registered_at": "2026-12-10T21:37:27+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-14T08:59:48+00:00",
+    "final_scores": [
+      {
+        "name": "San Francisco 49ers",
+        "score": "27"
+      },
+      {
+        "name": "Los Angeles Rams",
+        "score": "12"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "americanfootball_nfl",

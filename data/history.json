@@ -446,5 +446,14 @@
     "input_rows": 200,
     "offer_count": 100,
     "reviewed_count": 0
+  },
+  {
+    "generated_at": "2026-12-16T09:13:06+00:00",
+    "sports": [
+      "icehockey_nhl"
+    ],
+    "input_rows": 176,
+    "offer_count": 88,
+    "reviewed_count": 1
   }
 ]

@@ -3491,8 +3491,20 @@
     "observed_at": "2026-12-10T21:37:25Z",
     "registered_at": "2026-12-10T21:37:27+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-16T09:13:06+00:00",
+    "final_scores": [
+      {
+        "name": "Jacksonville Jaguars",
+        "score": "27"
+      },
+      {
+        "name": "Pittsburgh Steelers",
+        "score": "9"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "soccer_epl",
@@ -3652,6 +3664,24 @@
     "estimated_ev": 7.7,
     "observed_at": "2026-12-13T09:56:57Z",
     "registered_at": "2026-12-13T09:56:57+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "icehockey_nhl",
+    "event": "a49a0cb4d2d6fcae0b51bc1552a1bd5b",
+    "home_team": "Anaheim Ducks",
+    "away_team": "Vancouver Canucks",
+    "commence_time": "2026-12-17T02:10:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Vancouver Canucks",
+    "bookmaker": "matchbook",
+    "odds": 3.4,
+    "estimated_ev": 5.16,
+    "observed_at": "2026-12-16T09:12:49Z",
+    "registered_at": "2026-12-16T09:13:06+00:00",
     "stake": 100,
     "status": "PENDING",
     "profit": null

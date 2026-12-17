@@ -464,5 +464,14 @@
     "input_rows": 2580,
     "offer_count": 1290,
     "reviewed_count": 35
+  },
+  {
+    "generated_at": "2026-12-17T15:09:11+00:00",
+    "sports": [
+      "basketball_nba"
+    ],
+    "input_rows": 300,
+    "offer_count": 150,
+    "reviewed_count": 0
   }
 ]

@@ -3847,5 +3847,41 @@
     "stake": 100,
     "status": "PENDING",
     "profit": null
+  },
+  {
+    "sport": "americanfootball_nfl",
+    "event": "9f507007b9c0a7082c1471a5fa841336",
+    "home_team": "Las Vegas Raiders",
+    "away_team": "Denver Broncos",
+    "commence_time": "2026-12-20T21:25:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Las Vegas Raiders",
+    "bookmaker": "matchbook",
+    "odds": 3.8,
+    "estimated_ev": 5.48,
+    "observed_at": "2026-12-18T23:44:56Z",
+    "registered_at": "2026-12-18T23:44:56+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "americanfootball_nfl",
+    "event": "9f507007b9c0a7082c1471a5fa841336",
+    "home_team": "Las Vegas Raiders",
+    "away_team": "Denver Broncos",
+    "commence_time": "2026-12-20T21:25:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Las Vegas Raiders",
+    "bookmaker": "betfair_ex_eu",
+    "odds": 3.8,
+    "estimated_ev": 5.48,
+    "observed_at": "2026-12-18T23:44:45Z",
+    "registered_at": "2026-12-18T23:44:56+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
   }
 ]

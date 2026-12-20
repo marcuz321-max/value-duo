@@ -3955,5 +3955,23 @@
     "stake": 100,
     "status": "PENDING",
     "profit": null
+  },
+  {
+    "sport": "americanfootball_nfl",
+    "event": "b2759105c27a25289ea1938f290c50fd",
+    "home_team": "Kansas City Chiefs",
+    "away_team": "New England Patriots",
+    "commence_time": "2026-12-22T01:15:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "New England Patriots",
+    "bookmaker": "matchbook",
+    "odds": 6.4,
+    "estimated_ev": 11.88,
+    "observed_at": "2026-12-20T23:39:16Z",
+    "registered_at": "2026-12-20T23:39:19+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
   }
 ]

@@ -563,5 +563,14 @@
     "input_rows": 1280,
     "offer_count": 640,
     "reviewed_count": 4
+  },
+  {
+    "generated_at": "2026-12-23T00:32:12+00:00",
+    "sports": [
+      "soccer_epl"
+    ],
+    "input_rows": 2730,
+    "offer_count": 1365,
+    "reviewed_count": 20
   }
 ]

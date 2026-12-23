@@ -4049,8 +4049,20 @@
     "observed_at": "2026-12-18T15:03:55Z",
     "registered_at": "2026-12-18T15:04:30+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "WIN",
+    "profit": 500.0,
+    "settled_at": "2026-12-23T00:32:12+00:00",
+    "final_scores": [
+      {
+        "name": "Kansas City Chiefs",
+        "score": "20"
+      },
+      {
+        "name": "New England Patriots",
+        "score": "23"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "americanfootball_nfl",
@@ -4217,8 +4229,20 @@
     "observed_at": "2026-12-20T14:36:37Z",
     "registered_at": "2026-12-20T14:36:43+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "WIN",
+    "profit": 520.0,
+    "settled_at": "2026-12-23T00:32:12+00:00",
+    "final_scores": [
+      {
+        "name": "Kansas City Chiefs",
+        "score": "20"
+      },
+      {
+        "name": "New England Patriots",
+        "score": "23"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "americanfootball_nfl",
@@ -4235,8 +4259,20 @@
     "observed_at": "2026-12-20T23:39:16Z",
     "registered_at": "2026-12-20T23:39:19+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "WIN",
+    "profit": 540.0,
+    "settled_at": "2026-12-23T00:32:12+00:00",
+    "final_scores": [
+      {
+        "name": "Kansas City Chiefs",
+        "score": "20"
+      },
+      {
+        "name": "New England Patriots",
+        "score": "23"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "basketball_nba",
@@ -4253,8 +4289,20 @@
     "observed_at": "2026-12-21T17:56:49Z",
     "registered_at": "2026-12-21T17:57:23+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-23T00:32:12+00:00",
+    "final_scores": [
+      {
+        "name": "Orlando Magic",
+        "score": "136"
+      },
+      {
+        "name": "Sacramento Kings",
+        "score": "103"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "basketball_nba",
@@ -4271,8 +4319,20 @@
     "observed_at": "2026-12-21T17:56:39Z",
     "registered_at": "2026-12-21T17:57:23+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-23T00:32:12+00:00",
+    "final_scores": [
+      {
+        "name": "Los Angeles Lakers",
+        "score": "109"
+      },
+      {
+        "name": "Indiana Pacers",
+        "score": "108"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "basketball_nba",
@@ -4289,8 +4349,20 @@
     "observed_at": "2026-12-21T17:56:51Z",
     "registered_at": "2026-12-21T17:57:23+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-23T00:32:12+00:00",
+    "final_scores": [
+      {
+        "name": "Los Angeles Lakers",
+        "score": "109"
+      },
+      {
+        "name": "Indiana Pacers",
+        "score": "108"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "americanfootball_nfl",
@@ -4360,6 +4432,96 @@
     "estimated_ev": 3.74,
     "observed_at": "2026-12-22T15:55:27Z",
     "registered_at": "2026-12-22T15:55:35+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "680ffa7384c1137e4ff2049506e55af2",
+    "home_team": "Hull City",
+    "away_team": "Liverpool",
+    "commence_time": "2026-12-26T17:30:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Hull City",
+    "bookmaker": "unibet_nl",
+    "odds": 6.5,
+    "estimated_ev": 7.3,
+    "observed_at": "2026-12-23T00:31:52Z",
+    "registered_at": "2026-12-23T00:32:12+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "680ffa7384c1137e4ff2049506e55af2",
+    "home_team": "Hull City",
+    "away_team": "Liverpool",
+    "commence_time": "2026-12-26T17:30:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Hull City",
+    "bookmaker": "unibet_se",
+    "odds": 6.5,
+    "estimated_ev": 7.3,
+    "observed_at": "2026-12-23T00:31:24Z",
+    "registered_at": "2026-12-23T00:32:12+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "680ffa7384c1137e4ff2049506e55af2",
+    "home_team": "Hull City",
+    "away_team": "Liverpool",
+    "commence_time": "2026-12-26T17:30:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Hull City",
+    "bookmaker": "betfair_ex_eu",
+    "odds": 6.4,
+    "estimated_ev": 5.49,
+    "observed_at": "2026-12-23T00:31:49Z",
+    "registered_at": "2026-12-23T00:32:12+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "680ffa7384c1137e4ff2049506e55af2",
+    "home_team": "Hull City",
+    "away_team": "Liverpool",
+    "commence_time": "2026-12-26T17:30:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Hull City",
+    "bookmaker": "matchbook",
+    "odds": 6.4,
+    "estimated_ev": 5.49,
+    "observed_at": "2026-12-23T00:31:49Z",
+    "registered_at": "2026-12-23T00:32:12+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "66cb0f1b125af7ca4659af3183762b24",
+    "home_team": "Crystal Palace",
+    "away_team": "Arsenal",
+    "commence_time": "2026-12-27T19:00:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Crystal Palace",
+    "bookmaker": "betfair_ex_eu",
+    "odds": 7.6,
+    "estimated_ev": 5.44,
+    "observed_at": "2026-12-23T00:31:49Z",
+    "registered_at": "2026-12-23T00:32:12+00:00",
     "stake": 100,
     "status": "PENDING",
     "profit": null

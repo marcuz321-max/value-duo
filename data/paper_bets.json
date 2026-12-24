@@ -4633,5 +4633,23 @@
     "stake": 100,
     "status": "PENDING",
     "profit": null
+  },
+  {
+    "sport": "americanfootball_nfl",
+    "event": "d9a186d988a3ede2a33e504f4890fe52",
+    "home_team": "Miami Dolphins",
+    "away_team": "Buffalo Bills",
+    "commence_time": "2027-01-03T18:00:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Miami Dolphins",
+    "bookmaker": "gtbets",
+    "odds": 10.05,
+    "estimated_ev": 5.82,
+    "observed_at": "2026-12-24T15:43:53Z",
+    "registered_at": "2026-12-24T15:44:36+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
   }
 ]

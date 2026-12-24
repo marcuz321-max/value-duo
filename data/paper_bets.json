@@ -4615,5 +4615,23 @@
     "stake": 100,
     "status": "PENDING",
     "profit": null
+  },
+  {
+    "sport": "icehockey_nhl",
+    "event": "9128196a21d38371bc9caae9e2b5c446",
+    "home_team": "Montréal Canadiens",
+    "away_team": "Toronto Maple Leafs",
+    "commence_time": "2026-12-27T00:00:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Toronto Maple Leafs",
+    "bookmaker": "betonlineag",
+    "odds": 2.66,
+    "estimated_ev": 3.2,
+    "observed_at": "2026-12-24T00:26:50Z",
+    "registered_at": "2026-12-24T00:27:26+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
   }
 ]

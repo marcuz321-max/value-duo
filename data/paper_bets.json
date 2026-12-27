@@ -4981,5 +4981,41 @@
     "stake": 100,
     "status": "PENDING",
     "profit": null
+  },
+  {
+    "sport": "basketball_nba",
+    "event": "169054107e05e46cd457492d878e90fe",
+    "home_team": "Denver Nuggets",
+    "away_team": "Indiana Pacers",
+    "commence_time": "2026-12-28T01:10:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Indiana Pacers",
+    "bookmaker": "matchbook",
+    "odds": 5.4,
+    "estimated_ev": 3.59,
+    "observed_at": "2026-12-27T23:58:51Z",
+    "registered_at": "2026-12-27T23:59:01+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "basketball_nba",
+    "event": "169054107e05e46cd457492d878e90fe",
+    "home_team": "Denver Nuggets",
+    "away_team": "Indiana Pacers",
+    "commence_time": "2026-12-28T01:10:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Indiana Pacers",
+    "bookmaker": "betfair_ex_eu",
+    "odds": 5.4,
+    "estimated_ev": 3.59,
+    "observed_at": "2026-12-27T23:58:51Z",
+    "registered_at": "2026-12-27T23:59:01+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
   }
 ]

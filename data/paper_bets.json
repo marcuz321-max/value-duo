@@ -5527,5 +5527,23 @@
     "stake": 100,
     "status": "PENDING",
     "profit": null
+  },
+  {
+    "sport": "icehockey_nhl",
+    "event": "3082078e6a56568eb27e7a87b641c9da",
+    "home_team": "Colorado Avalanche",
+    "away_team": "St Louis Blues",
+    "commence_time": "2026-12-30T02:10:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "St Louis Blues",
+    "bookmaker": "matchbook",
+    "odds": 2.96,
+    "estimated_ev": 4.57,
+    "observed_at": "2026-12-30T01:21:38Z",
+    "registered_at": "2026-12-30T01:21:58+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
   }
 ]

@@ -5453,8 +5453,20 @@
     "observed_at": "2026-12-29T16:35:35Z",
     "registered_at": "2026-12-29T16:35:52+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-31T01:05:57+00:00",
+    "final_scores": [
+      {
+        "name": "Sacramento Kings",
+        "score": "85"
+      },
+      {
+        "name": "Philadelphia 76ers",
+        "score": "128"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "basketball_nba",
@@ -5471,8 +5483,20 @@
     "observed_at": "2026-12-29T16:34:53Z",
     "registered_at": "2026-12-29T16:35:52+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-31T01:05:57+00:00",
+    "final_scores": [
+      {
+        "name": "Oklahoma City Thunder",
+        "score": "116"
+      },
+      {
+        "name": "Milwaukee Bucks",
+        "score": "104"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "basketball_nba",
@@ -5489,8 +5513,20 @@
     "observed_at": "2026-12-29T16:35:45Z",
     "registered_at": "2026-12-29T16:35:52+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-31T01:05:57+00:00",
+    "final_scores": [
+      {
+        "name": "Oklahoma City Thunder",
+        "score": "116"
+      },
+      {
+        "name": "Milwaukee Bucks",
+        "score": "104"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "basketball_nba",
@@ -5507,8 +5543,20 @@
     "observed_at": "2026-12-29T16:35:35Z",
     "registered_at": "2026-12-29T16:35:52+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-31T01:05:57+00:00",
+    "final_scores": [
+      {
+        "name": "Oklahoma City Thunder",
+        "score": "116"
+      },
+      {
+        "name": "Milwaukee Bucks",
+        "score": "104"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "basketball_nba",
@@ -5525,8 +5573,20 @@
     "observed_at": "2026-12-29T16:35:45Z",
     "registered_at": "2026-12-29T16:35:52+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2026-12-31T01:05:57+00:00",
+    "final_scores": [
+      {
+        "name": "Indiana Pacers",
+        "score": "120"
+      },
+      {
+        "name": "Los Angeles Clippers",
+        "score": "118"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "icehockey_nhl",
@@ -5560,6 +5620,42 @@
     "estimated_ev": 21.1,
     "observed_at": "2026-12-30T17:31:06Z",
     "registered_at": "2026-12-30T17:31:19+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "b8a1f873d3951ef7d81eac51e422e5e3",
+    "home_team": "Arsenal",
+    "away_team": "Ipswich Town",
+    "commence_time": "2027-01-02T15:00:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Ipswich Town",
+    "bookmaker": "betfair_ex_eu",
+    "odds": 18.0,
+    "estimated_ev": 18.87,
+    "observed_at": "2026-12-31T01:05:34Z",
+    "registered_at": "2026-12-31T01:05:57+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "b8a1f873d3951ef7d81eac51e422e5e3",
+    "home_team": "Arsenal",
+    "away_team": "Ipswich Town",
+    "commence_time": "2027-01-02T15:00:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Ipswich Town",
+    "bookmaker": "betsson",
+    "odds": 16.54,
+    "estimated_ev": 9.05,
+    "observed_at": "2026-12-31T01:05:13Z",
+    "registered_at": "2026-12-31T01:05:57+00:00",
     "stake": 100,
     "status": "PENDING",
     "profit": null

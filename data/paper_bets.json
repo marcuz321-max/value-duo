@@ -5675,8 +5675,20 @@
     "observed_at": "2026-12-31T16:28:53Z",
     "registered_at": "2026-12-31T16:28:55+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2027-01-01T01:25:58+00:00",
+    "final_scores": [
+      {
+        "name": "Cleveland Cavaliers",
+        "score": "135"
+      },
+      {
+        "name": "Los Angeles Clippers",
+        "score": "123"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "basketball_nba",
@@ -5711,8 +5723,20 @@
     "observed_at": "2026-12-31T16:28:40Z",
     "registered_at": "2026-12-31T16:28:55+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2027-01-01T01:25:58+00:00",
+    "final_scores": [
+      {
+        "name": "Cleveland Cavaliers",
+        "score": "135"
+      },
+      {
+        "name": "Los Angeles Clippers",
+        "score": "123"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "basketball_nba",
@@ -5747,7 +5771,19 @@
     "observed_at": "2026-12-31T16:28:53Z",
     "registered_at": "2026-12-31T16:28:55+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2027-01-01T01:25:58+00:00",
+    "final_scores": [
+      {
+        "name": "Atlanta Hawks",
+        "score": "128"
+      },
+      {
+        "name": "Milwaukee Bucks",
+        "score": "111"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   }
 ]

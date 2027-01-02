@@ -5705,8 +5705,20 @@
     "observed_at": "2026-12-31T16:28:40Z",
     "registered_at": "2026-12-31T16:28:55+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2027-01-02T01:14:23+00:00",
+    "final_scores": [
+      {
+        "name": "New Orleans Pelicans",
+        "score": "111"
+      },
+      {
+        "name": "Los Angeles Lakers",
+        "score": "116"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "basketball_nba",
@@ -5753,8 +5765,20 @@
     "observed_at": "2026-12-31T16:28:53Z",
     "registered_at": "2026-12-31T16:28:55+00:00",
     "stake": 100,
-    "status": "PENDING",
-    "profit": null
+    "status": "LOSS",
+    "profit": -100.0,
+    "settled_at": "2027-01-02T01:14:23+00:00",
+    "final_scores": [
+      {
+        "name": "New Orleans Pelicans",
+        "score": "111"
+      },
+      {
+        "name": "Los Angeles Lakers",
+        "score": "116"
+      }
+    ],
+    "settlement_source": "THE_ODDS_API"
   },
   {
     "sport": "basketball_nba",
@@ -5800,6 +5824,60 @@
     "estimated_ev": 18.52,
     "observed_at": "2027-01-01T16:45:06Z",
     "registered_at": "2027-01-01T16:45:42+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "b8a1f873d3951ef7d81eac51e422e5e3",
+    "home_team": "Arsenal",
+    "away_team": "Ipswich Town",
+    "commence_time": "2027-01-02T15:00:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Ipswich Town",
+    "bookmaker": "nordicbet",
+    "odds": 22.0,
+    "estimated_ev": 17.14,
+    "observed_at": "2027-01-02T01:14:19Z",
+    "registered_at": "2027-01-02T01:14:23+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "b8a1f873d3951ef7d81eac51e422e5e3",
+    "home_team": "Arsenal",
+    "away_team": "Ipswich Town",
+    "commence_time": "2027-01-02T15:00:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Ipswich Town",
+    "bookmaker": "onexbet",
+    "odds": 22.0,
+    "estimated_ev": 17.01,
+    "observed_at": "2027-01-02T01:14:15Z",
+    "registered_at": "2027-01-02T01:14:23+00:00",
+    "stake": 100,
+    "status": "PENDING",
+    "profit": null
+  },
+  {
+    "sport": "soccer_epl",
+    "event": "0adfaae378e6b3c226a470a9b771409e",
+    "home_team": "Liverpool",
+    "away_team": "Coventry City",
+    "commence_time": "2027-01-02T15:00:00Z",
+    "market": "h2h",
+    "line": "full_time",
+    "outcome": "Coventry City",
+    "bookmaker": "unibet_se",
+    "odds": 14.0,
+    "estimated_ev": 16.16,
+    "observed_at": "2027-01-02T01:14:14Z",
+    "registered_at": "2027-01-02T01:14:23+00:00",
     "stake": 100,
     "status": "PENDING",
     "profit": null
